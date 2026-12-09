@@ -1,15 +1,12 @@
 <!-- Animated Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070C1F,55:0F1D42,100:00B4D8&height=230§ion=header&text=Airline%20Profitability%20Intelligence&fontSize=36&fontColor=FFFFFF&fontAlignY=38&desc=End-to-End%20Aviation%20Data%20Warehouse%20%7C%20SQL%20Server%20%7C%20Power%20BI&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070C1F,50:0F1D42,100:0077B6&height=280§ion=header&text=Airline%20Profitability%20Intelligence&fontSize=38&fontColor=FFFFFF&fontAlignY=31&desc=End-to-End%20Aviation%20Data%20Warehouse%20%7C%20SQL%20Server%20%7C%20Power%20BI&descAlignY=47&descSize=16&animation=twinkling" width="100%" />
 </p>
 
-<!-- Live Typing Animation -->
+<!-- Key Highlights Strip -->
 <p align="center">
-  <a href="https://github.com/MohamedGomaa11111/Airline-Profitability-Intelligence">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=00E5FF¢er=true&vCenter=true&width=780&lines=%24115.56B+Total+Revenue+%7C+%241.28B+Disruption+Cost+Erosion;Galaxy+Schema+Data+Warehouse+in+Python+%2B+SQL+Server;T-SQL+Multi-CTEs+%2B+Window+Functions+%2B+DAX+Cost+Modeling;78.5%25+On-Time+Performance+%7C+83.29%25+Weather-Driven+Cancellations" alt="Typing SVG" />
-  </a>
+  <b>✈️ $115.56B Revenue</b>  •  <b>💸 $1.28B Disruption Cost Erosion</b>  •  <b>🗄️ Galaxy Schema SQL DW</b>  •  <b>📊 Power BI Command Center</b>
 </p>
-
 <!-- Tech Stack Badges -->
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
