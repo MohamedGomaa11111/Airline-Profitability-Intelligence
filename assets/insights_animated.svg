@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="100%" height="270">
+  <rect width="1200" height="270" rx="12" fill="#070E21" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Left Panel: Controllable vs External Delay Attribution -->
+  <g transform="translate(20, 18)">
+    <rect width="570" height="234" rx="10" fill="#0B132B" stroke="#00F5D4" stroke-opacity="0.4"/>
+    <text x="18" y="30" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800">DELAY COST ATTRIBUTION ($1.28B TOTAL LOSS)</text>
+    <text x="18" y="48" fill="#00F5D4" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">70.85% ($905.65M) is Internally Controllable by Airlines</text>
+
+    <!-- Bars -->
+    <g transform="translate(18, 72)" font-family="Segoe UI, sans-serif" font-size="12">
+      <text y="14" fill="#E2E8F0" font-weight="700">Late Aircraft</text>
+      <rect x="115" y="3" width="320" height="14" rx="4" fill="#060C1D"/>
+      <rect x="115" y="3" width="288" height="14" rx="4" fill="#00F5D4">
+        <animate attributeName="width" from="0" to="288" dur="1.4s" fill="freeze"/>
+      </rect>
+      <text x="448" y="14" fill="#00F5D4" font-weight="800">$458.2M (35.9%)</text>
+
+      <text y="46" fill="#E2E8F0" font-weight="700">Carrier Delay</text>
+      <rect x="115" y="35" width="320" height="14" rx="4" fill="#060C1D"/>
+      <rect x="115" y="35" width="281" height="14" rx="4" fill="#00F5D4">
+        <animate attributeName="width" from="0" to="281" dur="1.6s" fill="freeze"/>
+      </rect>
+      <text x="448" y="46" fill="#00F5D4" font-weight="800">$447.4M (35.0%)</text>
+
+      <text y="78" fill="#94A3B8" font-weight="600">NAS (Airspace)</text>
+      <rect x="115" y="67" width="320" height="14" rx="4" fill="#060C1D"/>
+      <rect x="115" y="67" width="171" height="14" rx="4" fill="#38BDF8">
+        <animate attributeName="width" from="0" to="171" dur="1.8s" fill="freeze"/>
+      </rect>
+      <text x="448" y="78" fill="#38BDF8" font-weight="700">$271.5M (21.2%)</text>
+
+      <text y="110" fill="#94A3B8" font-weight="600">Weather</text>
+      <rect x="115" y="99" width="320" height="14" rx="4" fill="#060C1D"/>
+      <rect x="115" y="99" width="63" height="14" rx="4" fill="#F59E0B">
+        <animate attributeName="width" from="0" to="63" dur="2.0s" fill="freeze"/>
+      </rect>
+      <text x="448" y="110" fill="#F59E0B" font-weight="700">$99.4M (7.8%)</text>
+
+      <text y="142" fill="#94A3B8" font-weight="600">Security</text>
+      <rect x="115" y="131" width="320" height="14" rx="4" fill="#060C1D"/>
+      <rect x="115" y="131" width="4" height="14" rx="2" fill="#EF4444"/>
+      <text x="448" y="142" fill="#94A3B8" font-weight="600">$1.7M (0.1%)</text>
+    </g>
+  </g>
+
+  <!-- Right Panel: Haul Disruption Drag + Weekly Volatility -->
+  <g transform="translate(610, 18)">
+    <rect width="570" height="234" rx="10" fill="#0B132B" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <text x="18" y="30" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="15" font-weight="800">HAUL VULNERABILITY &amp; WEEKLY VOLATILITY</text>
+    <text x="18" y="48" fill="#F59E0B" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Short-Haul suffers 13.5x higher Disruption-to-Revenue drag</text>
+
+    <g transform="translate(18, 72)" font-family="Segoe UI, sans-serif" font-size="12">
+      <text y="14" fill="#F59E0B" font-weight="700">Short-Haul (&lt;500m)</text>
+      <rect x="145" y="3" width="280" height="14" rx="4" fill="#060C1D"/>
+      <rect x="145" y="3" width="265" height="14" rx="4" fill="#F59E0B">
+        <animate attributeName="width" from="0" to="265" dur="1.5s" fill="freeze"/>
+      </rect>
+      <text x="438" y="14" fill="#F59E0B" font-weight="800">4.20% Rev Drag</text>
+
+      <text y="46" fill="#E2E8F0" font-weight="600">Medium-Haul</text>
+      <rect x="145" y="35" width="280" height="14" rx="4" fill="#060C1D"/>
+      <rect x="145" y="35" width="72" height="14" rx="4" fill="#38BDF8">
+        <animate attributeName="width" from="0" to="72" dur="1.7s" fill="freeze"/>
+      </rect>
+      <text x="438" y="46" fill="#38BDF8" font-weight="700">1.13% Rev Drag</text>
+
+      <text y="78" fill="#10B981" font-weight="700">Long-Haul (&gt;1500m)</text>
+      <rect x="145" y="67" width="280" height="14" rx="4" fill="#060C1D"/>
+      <rect x="145" y="67" width="20" height="14" rx="4" fill="#10B981">
+        <animate attributeName="width" from="0" to="20" dur="1.9s" fill="freeze"/>
+      </rect>
+      <text x="438" y="78" fill="#10B981" font-weight="800">0.31% Rev Drag</text>
+
+      <!-- Bottom Callout Cards inside Right Panel -->
+      <g transform="translate(0, 102)">
+        <rect width="260" height="46" rx="7" fill="#060C1D" stroke="#F59E0B" stroke-opacity="0.4"/>
+        <text x="12" y="19" fill="#94A3B8" font-size="10" font-weight="700">PEAK DISRUPTION DAYS</text>
+        <text x="12" y="37" fill="#F59E0B" font-size="13" font-weight="800">Thu &amp; Sun: 21.8% Delay ($462M)</text>
+      </g>
+      <g transform="translate(274, 102)">
+        <rect width="260" height="46" rx="7" fill="#060C1D" stroke="#10B981" stroke-opacity="0.4"/>
+        <text x="12" y="19" fill="#94A3B8" font-size="10" font-weight="700">CLEANEST OPERATING DAY</text>
+        <text x="12" y="37" fill="#10B981" font-size="13" font-weight="800">Tuesday: 82.4% OTP ($125M)</text>
+      </g>
+    </g>
+  </g>
+</svg>

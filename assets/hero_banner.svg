@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="280">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060C1D"/>
+      <stop offset="55%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#111C44"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="82%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowSky" cx="15%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <path id="flightArc" d="M 60 245 Q 640 195 1145 72"/>
+  </defs>
+
+  <rect width="1200" height="280" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="280" rx="16" fill="url(#glowCyan)"/>
+  <rect width="1200" height="280" rx="16" fill="url(#glowSky)"/>
+  <rect x="1.5" y="1.5" width="1197" height="277" rx="15" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <!-- Subtle Radar Grid -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="70" x2="1200" y2="70"/>
+    <line x1="0" y1="140" x2="1200" y2="140"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="300" y1="0" x2="300" y2="280"/>
+    <line x1="600" y1="0" x2="600" y2="280"/>
+    <line x1="900" y1="0" x2="900" y2="280"/>
+  </g>
+
+  <!-- Animated Flight Trajectory Arc -->
+  <path d="M 60 245 Q 640 195 1145 72" fill="none" stroke="#00F5D4" stroke-width="2" stroke-dasharray="8 8" opacity="0.45">
+    <animate attributeName="stroke-dashoffset" from="160" to="0" dur="4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Waypoints -->
+  <circle cx="60" cy="245" r="4.5" fill="#38BDF8"/>
+  <circle cx="60" cy="245" r="9" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.7">
+    <animate attributeName="r" values="5;14;5" dur="2.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0;0.8" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1145" cy="72" r="4.5" fill="#F59E0B"/>
+  <circle cx="1145" cy="72" r="9" fill="none" stroke="#F59E0B" stroke-width="1.2" opacity="0.7">
+    <animate attributeName="r" values="5;14;5" dur="2.5s" begin="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0;0.8" dur="2.5s" begin="1.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Jet Gliding Along Trajectory -->
+  <g>
+    <path d="M12 0 L-6 -7 L-3 0 L-6 7 Z" fill="#00F5D4" stroke="#060C1D" stroke-width="0.8"/>
+    <animateMotion dur="7s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#flightArc"/>
+    </animateMotion>
+  </g>
+
+  <!-- Live Telemetry Pill -->
+  <g transform="translate(52, 34)">
+    <rect width="420" height="28" rx="14" fill="#0F172A" stroke="#00F5D4" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="18" cy="14" r="4.5" fill="#00F5D4">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="18.5" fill="#00F5D4" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">
+      DATA ANALYTICS &amp; BI • 1,044,631 FLIGHTS ANALYZED
+    </text>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="52" y="114" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="35" font-weight="800" letter-spacing="0.4">
+    AIRLINE PROFITABILITY &amp;
+  </text>
+  <text x="52" y="156" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="35" font-weight="800" letter-spacing="0.4">
+    OPERATIONAL DISRUPTION INTELLIGENCE
+  </text>
+
+  <!-- Animated Accent Bar -->
+  <rect x="52" y="172" width="320" height="4" rx="2" fill="url(#accentLine)">
+    <animate attributeName="width" values="180;460;180" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="52" y="204" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="500">
+    Galaxy Data Warehouse (Python)  •  T-SQL Diagnostics (SQL Server 17)  •  Executive Command Center (Power BI)
+  </text>
+
+  <!-- Bottom Right Metric Badges -->
+  <g transform="translate(780, 224)">
+    <rect width="122" height="32" rx="8" fill="#132344" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="61" y="20.5" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">$115.56B REV</text>
+  </g>
+  <g transform="translate(914, 224)">
+    <rect width="122" height="32" rx="8" fill="#132344" stroke="#F59E0B" stroke-opacity="0.65"/>
+    <text x="61" y="20.5" fill="#F59E0B" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">$1.28B LOSS</text>
+  </g>
+  <g transform="translate(1048, 224)">
+    <rect width="118" height="32" rx="8" fill="#132344" stroke="#10B981" stroke-opacity="0.65"/>
+    <text x="59" y="20.5" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">58.5% NET</text>
+  </g>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="100%" height="170">
+  <defs>
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#132344"/>
+      <stop offset="100%" stop-color="#0B132B"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="170" rx="12" fill="#070E21" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Card 1: Revenue -->
+  <g transform="translate(14, 16)">
+    <rect width="166" height="138" rx="10" fill="url(#cBg)" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="14" y="26" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700">TOTAL EST. REVENUE</text>
+    <text x="14" y="64" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="25" font-weight="800">$115.56B</text>
+    <text x="14" y="92" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">RASM: <tspan fill="#00F5D4">$0.118</tspan> / ASM</text>
+    <rect x="14" y="114" width="138" height="6" rx="3" fill="#060C1D"/>
+    <rect x="14" y="114" width="138" height="6" rx="3" fill="#00F5D4">
+      <animate attributeName="width" from="0" to="138" dur="1.4s" fill="freeze"/>
+    </rect>
+  </g>
+
+  <!-- Card 2: Operating Margin -->
+  <g transform="translate(192, 16)">
+    <rect width="176" height="138" rx="10" fill="url(#cBg)" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="14" y="26" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700">EST. OPERATING MARGIN</text>
+    <text x="14" y="64" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="23" font-weight="800">$68.94B <tspan fill="#00F5D4" font-size="15">(59.7%)</tspan></text>
+    <text x="14" y="92" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Fuel Cost: <tspan fill="#38BDF8">$46.63B</tspan></text>
+    <rect x="14" y="114" width="148" height="6" rx="3" fill="#060C1D"/>
+    <rect x="14" y="114" width="88" height="6" rx="3" fill="#38BDF8">
+      <animate attributeName="width" from="0" to="88" dur="1.6s" fill="freeze"/>
+    </rect>
+  </g>
+
+  <!-- Card 3: Disruption Cost -->
+  <g transform="translate(380, 16)">
+    <rect width="166" height="138" rx="10" fill="url(#cBg)" stroke="#F59E0B" stroke-opacity="0.8"/>
+    <text x="14" y="26" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700">DISRUPTION COST</text>
+    <text x="14" y="64" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="25" font-weight="800">$1.28B</text>
+    <text x="14" y="92" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600"><tspan fill="#F59E0B">1.85%</tspan> margin erosion</text>
+    <rect x="14" y="114" width="138" height="6" rx="3" fill="#060C1D"/>
+    <rect x="14" y="114" width="38" height="6" rx="3" fill="#F59E0B">
+      <animate attributeName="width" from="0" to="38" dur="1.7s" fill="freeze"/>
+    </rect>
+  </g>
+
+  <!-- Card 4: Net Margin -->
+  <g transform="translate(558, 16)">
+    <rect width="176" height="138" rx="10" fill="url(#cBg)" stroke="#10B981" stroke-opacity="0.8"/>
+    <text x="14" y="26" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700">NET ADJUSTED MARGIN</text>
+    <text x="14" y="64" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="23" font-weight="800">$67.66B <tspan fill="#10B981" font-size="15">(58.5%)</tspan></text>
+    <text x="14" y="92" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Operating minus Disruption</text>
+    <rect x="14" y="114" width="148" height="6" rx="3" fill="#060C1D"/>
+    <rect x="14" y="114" width="86" height="6" rx="3" fill="#10B981">
+      <animate attributeName="width" from="0" to="86" dur="1.8s" fill="freeze"/>
+    </rect>
+  </g>
+
+  <!-- Card 5: OTP + Load Factor -->
+  <g transform="translate(746, 16)">
+    <rect width="205" height="138" rx="10" fill="url(#cBg)" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="14" y="26" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700">ON-TIME &amp; LOAD FACTOR</text>
+    <text x="14" y="60" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="18.5" font-weight="800">78.5% <tspan fill="#94A3B8" font-size="11">OTP</tspan> | 79.1% <tspan fill="#94A3B8" font-size="11">LF</tspan></text>
+    <text x="14" y="88" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Delayed <tspan fill="#F59E0B">19.3%</tspan> | Cancel <tspan fill="#EF4444">2.3%</tspan></text>
+    <rect x="14" y="114" width="177" height="6" rx="3" fill="#060C1D"/>
+    <rect x="14" y="114" width="139" height="6" rx="3" fill="#00F5D4">
+      <animate attributeName="width" from="0" to="139" dur="1.9s" fill="freeze"/>
+    </rect>
+  </g>
+
+  <!-- Card 6: Live Rotating Airspace Radar -->
+  <g transform="translate(963, 16)">
+    <rect width="223" height="138" rx="10" fill="url(#cBg)" stroke="#00F5D4" stroke-opacity="0.55"/>
+    <text x="14" y="24" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700">AIRSPACE RADAR</text>
+    <g transform="translate(64, 82)">
+      <circle r="44" fill="#060C1D" stroke="#1E3A5F" stroke-width="1.5"/>
+      <circle r="28" fill="none" stroke="#1E3A5F" stroke-width="1" stroke-dasharray="3 3"/>
+      <circle r="13" fill="none" stroke="#1E3A5F" stroke-width="1"/>
+      <line x1="-44" y1="0" x2="44" y2="0" stroke="#1E3A5F" stroke-width="1"/>
+      <line x1="0" y1="-44" x2="0" y2="44" stroke="#1E3A5F" stroke-width="1"/>
+      <path d="M 0 0 L 0 -43 A 43 43 0 0 1 36 -23 Z" fill="url(#sweep)">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="19" cy="-14" r="3" fill="#F59E0B">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-16" cy="18" r="2.5" fill="#38BDF8">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" begin="1s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="3" fill="#00F5D4"/>
+    </g>
+    <text x="120" y="64" fill="#F59E0B" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="800">MODERATE</text>
+    <text x="120" y="84" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="17" font-weight="800">14.6m</text>
+    <text x="120" y="100" fill="#94A3B8" font-family="Segoe UI, sans-serif" font-size="10">Avg Delay</text>
+    <text x="120" y="120" fill="#00F5D4" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">1.04M Flights</text>
+  </g>
+</svg>
